@@ -4,7 +4,7 @@ Se identifican las mismas fases de un ciclo de vida tradicional, la única difer
 
 
 
- Orígenes de MDD
+# Orígenes de MDD
 El MDD define un nuevo paradigma para el desarrollo de software pero sus orígenes son reformulaciones y asociaciones de ideas anteriores 
 
 MDD es la evolución natural de la ingeniería de software basada en modelos enriquecida mediante el agregado de transformaciones automáticas entre modelos.
@@ -16,22 +16,22 @@ las tecnologías software
 Consecuentemente podemos señalar que el proceso MDD mantiene una fuerte coincidencia, en sus orígenes e ideas centrales, con el seminal concepto de abstracción y refinamientos sucesivos, el cual ha sido estudiado extensamente en varias notaciones formales.
 
 
- Beneficios de MDD
+#  Beneficios de MDD
 
 Dentro de las ventajas de MDD se encuentra la generación automática de código, mayor calidad en implementación (menos defectos), desarrollo ágil: aplicación de cambios rápido y fácil, permitiendo la evolución y el mantenimiento del sistema de una forma más simple; reúso de código y/o modelos.
 
 EL MDD permite mejorar las prácticas tradicionales de desarrollo de software:
 
-Incremento en la productividad
-Adaptación a los cambios tecnológicos
-Adaptación a los cambios en los requisitos
-Consistencia
-Re-uso
-Mejoras en la comunicación con los usuarios
-Mejoras en la comunicación entre los desarrolladores
-Captura de la experiencia
-Los modelos son productos de larga duración.
-Posibilidad de demorar las decisiones tecnológicas.
+* Incremento en la productividad
+* Adaptación a los cambios tecnológicos
+* Adaptación a los cambios en los requisitos
+* Consistencia
+* Re-uso
+* Mejoras en la comunicación con los usuarios
+* Mejoras en la comunicación entre los desarrolladores
+* Captura de la experiencia
+* Los modelos son productos de larga duración.
+* Posibilidad de demorar las decisiones tecnológicas
 
 
 

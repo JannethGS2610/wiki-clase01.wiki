@@ -3,7 +3,6 @@
 Se identifican las mismas fases de un ciclo de vida tradicional, la única diferencia está en el tipo de artefactos que se crean durante el proceso de desarrollo, ya que estos son modelos formales que pueden ser comprendidos por una computadora.
 
 
-
 # Orígenes de MDD
 El MDD define un nuevo paradigma para el desarrollo de software pero sus orígenes son reformulaciones y asociaciones de ideas anteriores 
 

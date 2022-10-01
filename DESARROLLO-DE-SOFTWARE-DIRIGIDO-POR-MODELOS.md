@@ -1,9 +1,8 @@
-# CONCEPTOS TEÓRICOS
+# CICLO DE VIDA DIRIGIDOS POR MODELOS
 
-El ciclo de vida dirigido por modelos;
 Se identifican las mismas fases de un ciclo de vida tradicional, la única diferencia está en el tipo de artefactos que se crean durante el proceso de desarrollo, ya que estos son modelos formales que pueden ser comprendidos por una computadora.
 
-![alt text](https://subir-imagen.com/i/m1Hlb)
+
 
  Orígenes de MDD
 El MDD define un nuevo paradigma para el desarrollo de software pero sus orígenes son reformulaciones y asociaciones de ideas anteriores 
